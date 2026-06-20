@@ -1,0 +1,174 @@
+[
+  {
+    "saved_at": "2026-05-03T04:16:27.046231",
+    "profile": {
+      "bmi": 31,
+      "goal": "Weight Loss",
+      "diet": "Vegetarian",
+      "name": "rahul sharma",
+      "age": 24,
+      "weight": 54,
+      "height": 132,
+      "gender": "Male",
+      "activity": "Sedentary",
+      "sleep": 9,
+      "water": 8,
+      "healthIssues": [
+        "Hypertension"
+      ]
+    },
+    "analysis": {
+      "bmi": {
+        "category": "Obese",
+        "color": "#ff3c6f",
+        "ideal_weight_kg": 31.5,
+        "value": 31
+      },
+      "diet_plan": [
+        {
+          "cal": "~380 kcal",
+          "items": [
+            "Oats + Banana + Nuts",
+            "Green Tea / Milk"
+          ],
+          "name": "Breakfast",
+          "time": "7:00 AM"
+        },
+        {
+          "cal": "~180 kcal",
+          "items": [
+            "Apple + Peanut Butter",
+            "OR Mixed Nuts"
+          ],
+          "name": "Mid-Morning",
+          "time": "10:00 AM"
+        },
+        {
+          "cal": "~550 kcal",
+          "items": [
+            "Dal + Brown Rice",
+            "2 Rotis + Sabzi",
+            "Curd / Raita"
+          ],
+          "name": "Lunch",
+          "time": "1:00 PM"
+        },
+        {
+          "cal": "~180 kcal",
+          "items": [
+            "Sprouts Chaat",
+            "OR Makhana + Green Tea"
+          ],
+          "name": "Snack",
+          "time": "4:00 PM"
+        },
+        {
+          "cal": "~450 kcal",
+          "items": [
+            "Paneer Bhurji + Roti",
+            "Veg Soup + Salad"
+          ],
+          "name": "Dinner",
+          "time": "7:30 PM"
+        }
+      ],
+      "nutrition": {
+        "daily_calories": 1100,
+        "macros": {
+          "carbs": 82,
+          "fat": 43,
+          "protein": 96
+        },
+        "water_glasses": 7,
+        "water_litres": 1.8
+      },
+      "profile_summary": {
+        "activity": "Sedentary",
+        "diet": "Vegetarian",
+        "goal": "Weight Loss",
+        "name": "rahul sharma"
+      },
+      "status": "success",
+      "timestamp": "2026-05-03T04:16:26.922391",
+      "tips": [
+        "Drink at least 8\u201310 glasses of water daily. Add lemon for extra minerals.",
+        "Aim for 7\u20139 hours of sleep. Great sleep habit!",
+        "Eat whole, unprocessed foods 80% of the time (the 80/20 rule).",
+        "Walk at least 8,000\u201310,000 steps daily for metabolic health.",
+        "Practice mindfulness or meditation for 10 minutes daily.",
+        "Get 15\u201320 min of morning sunlight for serotonin and vitamin D.",
+        "Eat in a 300\u2013500 kcal deficit. Never go below 1200 kcal (women) / 1500 kcal (men).",
+        "Try 16:8 Intermittent Fasting to naturally reduce intake."
+      ],
+      "workout_plan": [
+        {
+          "day": "Mon",
+          "exercises": [
+            "Jumping Jacks \u00d730",
+            "Burpees \u00d715",
+            "Mountain Climbers \u00d720",
+            "Jump Rope 3 min"
+          ],
+          "title": "HIIT Cardio"
+        },
+        {
+          "day": "Tue",
+          "exercises": [
+            "Push-ups \u00d720",
+            "Squats \u00d725",
+            "Lunges \u00d715 each",
+            "Plank 1 min"
+          ],
+          "title": "Full Body Circuit"
+        },
+        {
+          "day": "Wed",
+          "exercises": [
+            "Brisk Walk 45 min",
+            "Light Yoga 20 min",
+            "Foam Rolling"
+          ],
+          "title": "Active Recovery"
+        },
+        {
+          "day": "Thu",
+          "exercises": [
+            "Treadmill 30 min",
+            "Bicycle Crunches \u00d720",
+            "Leg Raises \u00d715",
+            "Russian Twist \u00d720"
+          ],
+          "title": "Cardio + Core"
+        },
+        {
+          "day": "Fri",
+          "exercises": [
+            "DB Rows \u00d715",
+            "Deadlifts \u00d712",
+            "Overhead Press \u00d712",
+            "Step-Ups \u00d720"
+          ],
+          "title": "Strength Circuit"
+        },
+        {
+          "day": "Sat",
+          "exercises": [
+            "Cycling 45 min",
+            "Swimming 30 min",
+            "Stair Climbing 20 min"
+          ],
+          "title": "Cardio Blast"
+        },
+        {
+          "day": "Sun",
+          "exercises": [
+            "Stretching 30 min",
+            "Meditation 15 min",
+            "Light Walk"
+          ],
+          "title": "REST & Recover"
+        }
+      ]
+    }
+  }
+]
